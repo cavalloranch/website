@@ -3,12 +3,23 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Stay | Cavallo Ranch</title>
-<meta name="description" content="Eight luxury hotel-style bedrooms with ensuite bathrooms, Restoration Hardware furnishings, and Casper mattresses at Cavallo Ranch in the Coachella Valley.">
-<link rel="canonical" href="https://cavalloranch.com/stay">
+<title>Cavallo Ranch Coachella Valley Vacation Rental Luxury Stay</title>
+<meta name="description" content="Cavallo Ranch Coachella Valley vacation rental for private escapes, weddings, and retreats in a 5-star villa estate. Explore this boutique oasis and reserve.">
+<link rel="canonical" href="https://cavalloranch.com/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Cavallo Ranch">
+<meta property="og:title" content="Cavallo Ranch Coachella Valley Vacation Rental Luxury Stay">
+<meta property="og:description" content="Cavallo Ranch Coachella Valley vacation rental for private escapes, weddings, and retreats in a 5-star villa estate. Explore this boutique oasis and reserve.">
+<meta property="og:url" content="https://cavalloranch.com/">
+<meta property="og:image" content="https://cavalloranch.com/assets/images/og-cavallo-ranch.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Aerial view of the Cavallo Ranch estate in the Coachella Valley">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://cavalloranch.com/assets/images/og-cavallo-ranch.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@300;400;500;600;700&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/assets/style.css">
 </head>
 <body>
@@ -16,13 +27,14 @@
 <header class="site-head">
   <div class="wrap">
     <a class="brand" href="/" aria-label="Cavallo Ranch home">
-      <img src="/assets/logo/cavallo-logo-sand.png" alt="Cavallo Ranch">
+      <img src="/assets/logo/cavallo-logo-orange.png" alt="Cavallo Ranch">
     </a>
     <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false"><span></span><span></span><span></span></button>
     <nav class="nav">
-      <a href="/">Home</a>
+      <a href="/" aria-current="page">Home</a>
       <a href="/experience">Experience</a>
-      <a href="/stay" aria-current="page">Stay</a>
+      <a href="/stay">Stay</a>
+      <a href="/events">Events</a>
       <a href="/local-attractions">Local Attractions</a>
       <a href="/contact">Contact</a>
       <a class="btn" href="https://cavalloranch.guestybookings.com/properties/632a0b07d43e4d0032bd73e0">Book Your Stay</a>
@@ -32,91 +44,122 @@
 
 <main>
 
-<section class="hero pagehero">
+<section class="hero hero--bare">
   <div class="hero__media">
-    <img src="/assets/images/stay-hero.jpg" alt="Luxury bedroom suite at Cavallo Ranch">
+    <img class="hero__poster" src="/assets/images/hero-poster.jpg" alt="Cavallo Ranch villa and infinity pool at dusk">
+    <video class="hero__video" autoplay muted loop playsinline preload="metadata"
+           poster="/assets/images/hero-poster.jpg" aria-hidden="true" tabindex="-1">
+      <source src="/assets/video/hero-loop.mp4" type="video/mp4">
+    </video>
   </div>
-  <div class="wrap">
-    <span class="eyebrow">Stay and Rest</span>
-    <h1>Eight suites, one quiet luxury</h1>
-  </div>
+  <!-- Heading kept for SEO/screen readers only; no visible text over the hero video. -->
+  <h1 class="sr-only">Cavallo Ranch</h1>
 </section>
 
-<section class="section" id="rooms">
+<section class="section">
   <div class="wrap">
     <div class="section-head center reveal">
-      <span class="eyebrow">Rooms</span>
-      <h2>An oasis of comfort and style</h2>
-      <p>Each of our eight luxury hotel-style rooms comes with its own ensuite bathroom — a private retreat after an activity-packed day in the sun. Restoration Hardware furnishings and premium bedding atop Casper mattresses await you.</p>
-    </div>
-
-    <div class="rooms reveal">
-      <article class="room">
-        <div class="room__media"><img src="/assets/images/room-01.jpg" alt="Andalusian suite with king bed and equestrian accent wall" loading="lazy"></div>
-        <h3>Andalusian</h3>
-        <p>King bed &middot; Ensuite bath &middot; Patio &amp; mountain view</p>
-      </article>
-      <article class="room">
-        <div class="room__media"><img src="/assets/images/room-02.jpg" alt="Appaloosa suite with king bed" loading="lazy"></div>
-        <h3>Appaloosa</h3>
-        <p>King bed &middot; Ensuite bath</p>
-      </article>
-      <article class="room">
-        <div class="room__media"><img src="/assets/images/room-03.jpg" alt="Azteca suite with two twin beds convertible to a king" loading="lazy"></div>
-        <h3>Azteca</h3>
-        <p>Two twin beds (convertible to king) &middot; Ensuite bath &middot; Patio access</p>
-      </article>
-      <article class="room">
-        <div class="room__media"><img src="/assets/images/room-04.jpg" alt="Criollo suite with four-poster king bed" loading="lazy"></div>
-        <h3>Criollo</h3>
-        <p>King four-poster &middot; Ensuite bath &middot; Desert view</p>
-      </article>
-      <article class="room">
-        <div class="room__media"><img src="/assets/images/room-05.jpg" alt="Friesian suite with king bed" loading="lazy"></div>
-        <h3>Friesian</h3>
-        <p>King bed &middot; Ensuite bath &middot; Patio &amp; mountain view</p>
-      </article>
-      <article class="room">
-        <div class="room__media"><img src="/assets/images/room-06.jpg" alt="Lusitano suite with king bed" loading="lazy"></div>
-        <h3>Lusitano</h3>
-        <p>King bed &middot; Ensuite bath</p>
-      </article>
-      <article class="room">
-        <div class="room__media"><img src="/assets/images/room-07.jpg" alt="Pampa suite with king bed" loading="lazy"></div>
-        <h3>Pampa</h3>
-        <p>King bed &middot; Ensuite bath</p>
-      </article>
-      <article class="room">
-        <div class="room__media"><img src="/assets/images/room-08.jpg" alt="Shetland bunk room" loading="lazy"></div>
-        <h3>Shetland</h3>
-        <p>Bunk beds &middot; Ensuite bath &middot; Ideal for kids</p>
-      </article>
+      <span class="eyebrow">The Estate</span>
+      <h2>An Extraordinary Desert Retreat for Unforgettable Gatherings</h2>
+      <p>Cavallo Ranch is an exclusive luxury estate in California's Coachella Valley, where extraordinary vacations, unforgettable celebrations, and world-class events come to life. With eight beautifully appointed bedrooms for up to 20 overnight guests and expansive grounds accommodating events of over 1,000 guests, the estate offers an unmatched setting for family retreats, destination weddings, corporate gatherings, and milestone celebrations. Paired with bespoke concierge services, curated experiences, and breathtaking desert surroundings, Cavallo Ranch delivers exceptional privacy, impeccable service, and unforgettable moments in one of the West's most spectacular destinations.</p>
     </div>
   </div>
-</section>
 
-<section class="section section--tint" id="virtual-tour">
   <div class="wrap">
-    <div class="section-head center reveal">
-      <span class="eyebrow">Virtual Tour</span>
-      <h2>Take a look around</h2>
-      <p>Walk the villa before you arrive — every room, the pool deck, and the grounds.</p>
-    </div>
     <div class="gallery reveal">
-      <figure class="g-8"><img src="/assets/images/tour-01.jpg" alt="Villa great room" loading="lazy"></figure>
-      <figure class="g-4"><img src="/assets/images/tour-02.jpg" alt="Kitchen and dining area" loading="lazy"></figure>
-      <figure class="g-4"><img src="/assets/images/tour-03.jpg" alt="Covered patio" loading="lazy"></figure>
-      <figure class="g-4"><img src="/assets/images/tour-04.jpg" alt="Pool deck at sunset" loading="lazy"></figure>
-      <figure class="g-4"><img src="/assets/images/tour-05.jpg" alt="Grounds and polo field" loading="lazy"></figure>
+      <figure class="g-8"><img src="/assets/images/home/pool-night.jpg" alt="Infinity pool and villa at night" loading="lazy"></figure>
+      <figure class="g-4"><img src="/assets/images/home/aerial-entrance.jpg" alt="Aerial view of the gated entrance" loading="lazy"></figure>
+      <figure class="g-6"><img src="/assets/images/home/aerial.jpg" alt="Aerial view of Cavallo Ranch estate" loading="lazy"></figure>
+      <figure class="g-6"><img src="/assets/images/home/beach-toys.jpg" alt="Lakeside beach and water toys" loading="lazy"></figure>
+    </div>
+  </div>
+</section>
+
+<section class="section section--tint" style="padding-block:0;">
+  <div class="amenities reveal">
+    <div class="amenity"><span class="num">8,500</span><p>Sq. Ft. Villa</p></div>
+    <div class="amenity"><span class="num">8</span><p>Private Bedrooms</p></div>
+    <div class="amenity"><span class="num">&infin;</span><p>Lake &amp; Infinity Pool</p></div>
+    <div class="amenity"><span class="num">4</span><p>Acre Polo Field</p></div>
+    <div class="amenity"><span class="num">20</span><p>Private Acres</p></div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <div class="section-head center reveal">
+      <span class="eyebrow">A Desert Oasis</span>
+      <h2>Explore, stay, and gather</h2>
+    </div>
+
+    <div class="feature reveal">
+      <div class="feature__media"><img src="/assets/images/experience/tennis-group1.jpg" alt="Guests enjoying tennis on the grounds" loading="lazy"></div>
+      <div>
+        <h3>The Cavallo Experience</h3>
+        <p>Every stay at Cavallo Ranch is designed around exceptional experiences. Enjoy a collection of complimentary amenities, including our private lake, tennis and basketball courts, bocce, beach volleyball, paddleboarding, and other outdoor activities, with equipment provided for your convenience.</p>
+        <p>Elevate your stay with bespoke concierge services tailored to your group. Arrange private chefs, butlers, in-villa spa treatments and massages, horseback riding and polo lessons, guided excursions, wellness experiences, live entertainment, and personalized itineraries. Whether you're seeking relaxation, adventure, or celebration, every detail is thoughtfully curated to create an unforgettable Cavallo Ranch experience.</p>
+        <a class="btn btn--ghost" href="/experience">Learn More</a>
+      </div>
+    </div>
+
+    <div class="feature feature--flip reveal">
+      <div class="feature__media"><img src="/assets/images/stay/criolo1.jpg" alt="Luxury bedroom suite with ensuite bath" loading="lazy"></div>
+      <div>
+        <h3>Stay and Rest</h3>
+        <p>Each of our eight luxury hotel-style rooms with ensuite bathrooms offers an oasis of comfort and style. Restoration Hardware furnishings and premium bedding atop Casper mattresses await you after an activity-packed day in the sun.</p>
+        <a class="btn btn--ghost" href="/stay">Learn More</a>
+      </div>
+    </div>
+
+    <div class="feature reveal">
+      <div class="feature__media"><img src="/assets/images/events/wedding-347.jpg" alt="Events and gatherings at Cavallo Ranch" loading="lazy"></div>
+      <div>
+        <h3>Events and Gatherings</h3>
+        <p>Cavallo Ranch provides an extraordinary setting for unforgettable events of every scale. From intimate family celebrations and destination weddings to executive retreats, corporate offsites, and large-scale brand activations, our private estate offers a versatile backdrop where exceptional experiences are brought to life. With expansive grounds, luxury amenities, and dedicated service, every gathering is thoughtfully designed to leave a lasting impression.</p>
+        <a class="btn btn--ghost" href="/events">Learn More</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <div class="feature reveal" style="margin:0;">
+      <div class="feature__media"><img src="/assets/images/experience/private-chef.jpg" alt="Private chef preparing a meal at Cavallo Ranch" loading="lazy"></div>
+      <div>
+        <span class="eyebrow">Bespoke Concierge</span>
+        <h3>Your wish is our command</h3>
+        <p>At Cavallo Ranch, every experience is tailored to your vision. Our dedicated concierge team designs unforgettable stays with private chefs, butlers, wellness and spa services, equestrian experiences, golf, wine tastings, adventure excursions, live entertainment, and fully customized itineraries—ensuring every moment is effortless, personal, and extraordinary.</p>
+        <a class="btn btn--ghost" href="/contact">Get in Touch</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section section--tint">
+  <div class="wrap">
+    <div class="location-grid">
+      <div class="section-head reveal">
+        <span class="eyebrow">Location</span>
+        <h2>Convenience and exclusivity</h2>
+        <p>Nestled at the strategic crossroads of La Quinta, Indio, and Thermal, Cavallo Ranch offers both. Within its secure 20-acre confines, guests savor tranquility while being mere moments away from vibrant attractions. Reach Thermal Airport for a private charter in just five minutes, or Palm Springs International Airport in thirty-five.</p>
+        <p style="margin-top:1.25rem;">From here you can easily explore Joshua Tree National Park, entertain the young ones at The Living Desert, or hit the greens at numerous local golf courses. Thrill-seekers have Thermal Racing Club nearby; shoppers can wander El Paseo; tennis enthusiasts might catch the BNP Paribas Open at Indian Wells. And during festival season, Cavallo Ranch is a stone's throw from the Coachella Valley Music and Arts Festival.</p>
+        <p style="margin-top:1.75rem;"><a class="btn btn--ghost" href="/local-attractions">Local Attractions</a></p>
+      </div>
+      <div class="map-embed reveal">
+        <iframe title="Aerial map of Cavallo Ranch in the Coachella Valley, near Palm Springs International Airport"
+                src="https://maps.google.com/maps?q=82200%20Avenue%2054,%20Thermal,%20CA%2092274&z=11&t=k&output=embed"
+                loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+      </div>
     </div>
   </div>
 </section>
 
 <section class="cta reveal">
   <div class="wrap">
-    <span class="eyebrow">Reserve Your Suites</span>
-    <h2>Rest is waiting</h2>
-    <p>Check availability and reserve your dates at Cavallo Ranch.</p>
+    <span class="eyebrow">Plan Your Stay</span>
+    <h2>Ready to create lifelong memories?</h2>
+    <p>Every aspect of your stay is crafted with precision to surpass your expectations, combining the excitement of Coachella with the serenity of Thermal.</p>
     <a class="btn btn--light" href="https://cavalloranch.guestybookings.com/properties/632a0b07d43e4d0032bd73e0">Book Your Stay</a>
   </div>
 </section>
@@ -127,13 +170,14 @@
   <div class="wrap">
     <div class="foot-grid">
       <div class="foot-brand">
-        <img src="/assets/logo/cavallo-logo-white.png" alt="Cavallo Ranch">
-        <p>An 8,500 sq ft villa estate in the Coachella Valley. Explore, stay, and gather.</p>
+        <img src="/assets/logo/cavallo-logo-crest-white.png" alt="Cavallo Ranch">
+        <p>A private 20-acre luxury estate in California's Coachella Valley.</p>
       </div>
       <div class="foot-col">
         <h4>Explore</h4>
         <a href="/experience">Experience</a>
         <a href="/stay">Stay</a>
+        <a href="/events">Events</a>
         <a href="/local-attractions">Local Attractions</a>
       </div>
       <div class="foot-col">
@@ -146,11 +190,13 @@
     </div>
     <div class="foot-bottom">
       <span>&copy; 2026 Cavallo Ranch &middot; 82200 #54 Ave., Thermal, CA 92274</span>
+      <span class="foot-legal"><a href="/privacy-policy">Privacy Policy</a></span>
       <span>All information is deemed reliable but not guaranteed.</span>
     </div>
   </div>
 </footer>
 
+  <a class="inquire-fab" href="https://cavalloranch.guestybookings.com/properties/632a0b07d43e4d0032bd73e0" aria-label="Inquire about your stay">Inquire</a>
 <script src="/assets/site.js"></script>
 </body>
 </html>

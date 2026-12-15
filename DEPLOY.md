@@ -65,35 +65,6 @@ photography is sensitive, that's the only way to lock it down on Vercel.
 Free alternative: Netlify's password protection is also paid, but Cloudflare Access
 offers a free tier that gates a site behind email verification.
 
-## Contact form (REQUIRED — currently not sending)
-
-The form posts to Formspree, which emails each submission to
-**reservations@cavalloranch.com**. Until you create the Formspree form and paste its
-ID in, the form will show a "not configured" message instead of sending. Five minutes:
-
-1. Go to [formspree.io](https://formspree.io) and sign up (free tier: 50 submissions/mo).
-2. **Create a new form.** Set the recipient / send-to address to
-   **reservations@cavalloranch.com**.
-3. Formspree gives you an endpoint like `https://formspree.io/f/abcdwxyz`. Copy the ID
-   (the `abcdwxyz` part after `/f/`).
-4. Open `contact/index.html`, find `YOUR_FORM_ID` in the `<form action=...>` tag, and
-   replace it with your ID.
-5. Commit and push. Vercel redeploys automatically.
-6. **Verify the recipient.** On first submission Formspree sends a confirmation email to
-   reservations@cavalloranch.com — someone with access to that inbox must click the link,
-   or delivery won't start. This is the step that most often explains "still no emails."
-7. Submit a real test through the live form and confirm it lands in the inbox
-   (check spam the first time).
-
-Notes:
-- The form includes a hidden honeypot field (`_gotcha`) that silently blocks most spam
-  bots, and a `_subject` line so inbox entries read "New inquiry from cavalloranch.com".
-- To send to more than one address, add them as additional recipients in the Formspree
-  form settings (multiple recipients may require a paid Formspree plan).
-- If you'd rather not use a third party, the alternative is a Vercel Serverless Function
-  plus Resend, which needs cavalloranch.com verified via DNS. More setup, no per-submission
-  limits. Ask and I can build that version instead.
-
 ## Going live on cavalloranch.com
 
 When you're ready to replace the Luxury Presence site:
